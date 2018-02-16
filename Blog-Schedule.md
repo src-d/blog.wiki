@@ -1,0 +1,24 @@
+This is a schedule for the coming up blog posts linking to the corresponding issues.
+
+2018Q1:
+- [ ] 2018/02/20: source{d} does FOSDEM 2018 (https://github.com/src-d/blog/pull/186)
+- [ ] 2018/02/27: Why did I join source{d}? Francesc Campoy (https://github.com/src-d/blog/pull/177)
+- [ ] 2018/03/06: The many roads towards a Clojure AST (https://github.com/src-d/blog/pull/63)
+- [ ] 2018/03/13: Babelfish and its many languages
+- [ ] 2018/03/20: next gen compiler (https://github.com/src-d/blog/pull/171)
+- [ ] 2018/03/27: Why did I join source{d}? XX
+
+2018Q2:
+- [ ] 2018/04/03:
+- [ ] 2018/04/10:
+- [ ] 2018/04/17:
+- [ ] 2018/04/24:  Why did I join source{d}? XX
+- [ ] 2018/05/01:
+- [ ] 2018/05/08:
+- [ ] 2018/05/15:
+- [ ] 2018/05/22:  Why did I join source{d}? XX
+- [ ] 2018/05/29:
+- [ ] 2018/06/05:
+- [ ] 2018/06/12:
+- [ ] 2018/06/19:  Why did I join source{d}? XX
+- [ ] 2018/06/26
