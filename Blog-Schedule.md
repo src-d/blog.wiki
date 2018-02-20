@@ -1,7 +1,7 @@
 This is a schedule for the coming up blog posts linking to the corresponding issues.
 
 2018Q1:
-- [ ] 2018/02/20: source{d} does FOSDEM 2018 [PR](https://github.com/src-d/blog/pull/186)
+- [x] 2018/02/20: source{d} does FOSDEM 2018 [PR](https://github.com/src-d/blog/pull/186)
 - [ ] 2018/02/27: Why did I join source{d}? Francesc Campoy [PR](https://github.com/src-d/blog/pull/177)
 - [ ] 2018/03/06: Calling C functions from BigQuery [Issue](https://github.com/src-d/blog/issues/180)
 - [ ] 2018/03/13: Babelfish and its many languages
